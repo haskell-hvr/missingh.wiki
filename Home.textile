@@ -16,20 +16,12 @@ h2. Starting Points
 * MissingH [[ApiChanges]]
 * [[Problems]]
 
-Using This Site:
-
-* [[Editing Wiki Pages|site:WikiEditing]]
-* [[Reporting Bugs|site:ReportingBugs]]
-* [[Account questions|site:AccountQuestions]], such as recovering a lost password, logging in, etc.
-* "Other Software.Complete.Org Projects":/software/projects
-* [[More Information on Software.Complete.Org|site:]]
-
 
 h2. Downloads: Source and Binaries
 
 
 * *Source downloads are available* from the "MissingH Hackage page":http://hackage.haskell.org/package/MissingH -- *scroll all the way down* to find them there
-* The latest development trees are available via Git; see below.
+* The latest development trees are available via the "MissingH Github Project Page":http://github.com/jgoerzen/missingh and with Git
 * You can find Debian packages from the "MissingH Debian Page":http://packages.debian.org/src:missingh.
 * RPMs and packages for many other Linux and BSD distributions are also included with your distribution.
 
@@ -37,22 +29,10 @@ h2. Downloads: Source and Binaries
 h2. Contributing to MissingH
 
 
-You can always download the source from the Downloads page and attach diffs.  But it's far better, both for you and for me, if you use Git.
-
-Please see our [[5-Minute Git Guide|site:GitGuide]].  You can check out the MissingH repository with:
-
-<pre>git clone git://git.complete.org/missingh</pre>
-
-You can also help by [[adding information to this wiki|site:WikiEditing]].
+You can always download the source from the Downloads page and attach diffs.  But it's far better, both for you and for me, if you use Git.  See http://help.github.com/ for more information.
 
 
 h2. Mailing List
 
 
 I encourage the use of the "haskell-cafe":http://haskell.org/mailman/listinfo/haskell-cafe mailing list for questions and discussions about MissingH.  Gmane has made available excellent "archives":http://news.gmane.org/gmane.comp.lang.haskell.cafe of this list as well.
-
-
-h2. Forum / Web Discussion Board
-
-
-There is a MissingH forum hosted right here on this site; just click the Forums tab above.
