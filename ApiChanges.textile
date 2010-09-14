@@ -2,15 +2,15 @@ This page attempts to document major changes to the MissingH API over version ch
 
 |_.Old Module|_.Dep Ver|_.Change Ver|_.New Location|
 |The Great Renaming | .| 0.18.0 |See [[TransitionPlanning]]|
-|MissingH.AnyDBM.*| .|0.18.0|Split off into [[anydbm:]]|
+|MissingH.AnyDBM.*| .|0.18.0|Split off into "anydbm":http://github.com/jgoerzen/anydbm|
 |MissingH.AnyDBM.FiniteMapDBM|0.13.0|0.16.0|None; FiniteMap removed from std lib (use MapDBM)|
 |MissingH.BlockIO| . |0.18.0 |Use "upstream":http://cryp.to/blockio/|
-|MissingH.ConfigParser.*| . |0.18.0|Split off into [[configfile:]]|
+|MissingH.ConfigParser.*| . |0.18.0|Split off into "configfile":http://github.com/jgoerzen/configfile|
 |MissingH.Email.Parser| .|0.18.0|Use [[FlattenMessage]]|
 |MissingH.FiniteMap|0.13.0|0.16.0|None; FiniteMap removed from std lib|
 |MissingH.Hsemail| .|0.18.0|Use "upstream":http://cryp.to/hsemail/|
-|MissingH.Logging| .|0.18.0|Split off into [[hslogger:]]|
-|MissingH.Network.FTP.*| .|0.18.0|Split off into [[ftphs:]]|
+|MissingH.Logging| .|0.18.0|Split off into "hslogger":http://github.com/jgoerzen/hslogger|
+|MissingH.Network.FTP.*| .|0.18.0|Split off into "ftphs":http://github.com/jgoerzen/ftphs|
 |MissingH.Path.FilePath| .|0.18.0|Use upstream "haskell-filepath":http://www-users.cs.york.ac.uk/~ndm/projects/libraries.php#filepath|
 |MissingH.Printf|0.13.0|0.16.0|None (use new standard Text.Printf instead)|
 |MissingH.Threads.Child| .|0.18.0|Use "upstream":http://cryp.to/child/|
