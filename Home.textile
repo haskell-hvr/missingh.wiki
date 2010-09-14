@@ -7,6 +7,7 @@ It also serves as a staging area of sorts for useful, general-purpose Haskell co
 
 But that doesn't mean that MissingH is of low quality.  It is backed by a rigorous unit test suite and comprehensive documentation.
 
+This software was written by "John Goerzen":http://www.complete.org/jgoerzen.  If you like it, you can send a few dollars my way via "my tip jar":http://www.complete.org/TipJar, though that is certainly optional and doesn't buy you anything.
 
 h2. Starting Points
 
