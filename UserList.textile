@@ -1,0 +1,11 @@
+h1. Projects that are known to use MissingH
+
+
+* "ftphs":http://github.com/jgoerzen/ftphs, a FTP client and server library for Haskell
+* "hpodder":http://github.com/jgoerzen/hpodder, a podcast downloader/aggregator
+* "Debian From Scratch":http://github.com/jgoerzen/dfsbuild, a tool to build bootable live Debian CDs
+* srcinst
+* "vcs-load-dirs":http://github.com/jgoerzen/vcs-load-dirs
+* "AnyDBM":http://github.com/jgoerzen/anydbm, a DBM-style database tool
+* MissingPy, an interface to Python
+* "ConfigFile":http://github.com/jgoerzen/configfile, a configuration file parser/writer
