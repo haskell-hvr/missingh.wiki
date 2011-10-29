@@ -3,7 +3,7 @@ h1. Welcome to MissingH
 
 MissingH is a large collection of assorted utility libraries for Haskell.  Its primary audience is Haskell programmers that want to get practical things done fast.
 
-It also serves as a staging area of sorts for useful, general-purpose Haskell code.  This could be code that may eventually wind up in base Haskell libraries, or it could grow into a library in its own and be forked off.  Or it could remain in MissingH indefinately.
+It also serves as a staging area of sorts for useful, general-purpose Haskell code.  This could be code that may eventually wind up in base Haskell libraries, or it could grow into a library in its own and be forked off.  Or it could remain in MissingH indefinitely.
 
 But that doesn't mean that MissingH is of low quality.  It is backed by a rigorous unit test suite and comprehensive documentation.
 
