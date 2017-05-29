@@ -9,4 +9,3 @@ h1. Projects that are known to use MissingH
 * "AnyDBM":http://github.com/jgoerzen/anydbm, a DBM-style database tool
 * MissingPy, an interface to Python
 * "ConfigFile":http://github.com/jgoerzen/configfile, a configuration file parser/writer
-* "git-annex":http://git-annex.branchable.com/
